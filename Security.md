@@ -39,3 +39,9 @@ include live credentials in an issue.
 
 DerivLab cannot place orders and does not connect to a broker. Synthetic option
 chains are not executable quotes. Nothing in the repository is investment advice.
+
+## Dependency alerts
+
+- Dependabot alerts are resolved before a release ships.
+- 1.2.0 upgrades Streamlit 1.54.0, PyArrow 23.0.1, and pytest 9.0.3 and requires Python 3.11.
+- CI installs the same pinned manifests used by the runtime image.

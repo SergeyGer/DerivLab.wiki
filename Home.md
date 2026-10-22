@@ -56,7 +56,7 @@ desks that trade against you and explain what they saw.
 - **Coverage:** 85% with an 80% CI gate; the generated badge lives in `docs/badges/coverage.svg`.
 - **One command:** `docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest` ([GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab)).
 - `main` is branch-protected with required checks:
-  - `Python 3.10 · lint + tests`
+  - `Python 3.11 · lint + tests`
   - `Docker image and health`
   - `Analyze Python`
   - `Docs · links + ADR`

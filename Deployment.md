@@ -85,7 +85,7 @@ default bind is loopback.
 ## Dev Containers
 
 Open the repository in VS Code and choose **Dev Containers: Reopen in Container**.
-The container uses Python 3.10, forwards `8501`, installs dependencies, and stops
+The container uses Python 3.11, forwards `8501`, installs dependencies, and stops
 when the window closes.
 
 ---
@@ -95,7 +95,7 @@ when the window closes.
 - Use Docker secrets or a runtime secret manager for the LLM key; environment
   variables are visible to `docker inspect`.
 - Put the app behind TLS and authentication for shared deployments.
-- Pin the image tag (`derivlab:1.1.0`) rather than relying on a floating tag.
+- Pin the image tag (`derivlab:1.2.0`) rather than relying on a floating tag.
 - Keep `restart: "no"` unless your platform explicitly requires a supervised
   restart policy.
 - Monitor outbound calls to the LLM provider for cost and latency.

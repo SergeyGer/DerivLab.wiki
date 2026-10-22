@@ -66,4 +66,4 @@ See [Getting Started](Getting-Started).
 ## Version
 
 `APP_VERSION` is defined in `derivlab/config.py`; the Docker image tag follows
-it. Current release: **1.1.0**.
+it. Current release: **1.2.0**.

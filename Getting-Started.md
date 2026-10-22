@@ -19,7 +19,7 @@ docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest
 Open **http://localhost:8501**. The image includes the bundled seed and runs the
 deterministic local AI models; no API key is required.
 
-[View the GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab) · tags: `latest`, `1.1.0`, `sha-<short>`.
+[View the GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab) · tags: `latest`, `1.2.0`, `sha-<short>`.
 
 Prefer a hosted widget? Use the
 [**Try the offline demo**](https://share.streamlit.io/deploy?repository=https://github.com/SergeyGer/DerivLab&branch=main&mainModule=app.py)
@@ -100,7 +100,7 @@ download fails. See [Data Pipeline](Data-Pipeline).
 ## 5. Local development (optional)
 
 ```bash
-python3.10 -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 streamlit run app.py
@@ -126,7 +126,7 @@ The repository includes `.devcontainer/`:
 2. Open the repository.
 3. **Dev Containers: Reopen in Container**.
 
-The container runs Python 3.10, forwards port `8501`, installs dependencies, and
+The container runs Python 3.11, forwards port `8501`, installs dependencies, and
 uses `shutdownAction: stopContainer`. It is designed for developers on different
 laptops and avoids host-specific paths. See [Deployment](Deployment).
 

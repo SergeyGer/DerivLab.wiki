@@ -79,7 +79,7 @@ See [Architecture Decisions](Architecture-Decisions) for the summary.
 
 See [Versioning](Versioning) and
 [`docs/VERSIONING.md`](https://github.com/SergeyGer/DerivLab/blob/main/docs/VERSIONING.md).
-Current release: **1.1.0**.
+Current release: **1.2.0**.
 
 ---
 

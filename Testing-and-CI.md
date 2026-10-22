@@ -14,7 +14,7 @@ ruff check .
 The suite contains **248 tests** and passes on:
 
 - Python 3.12 (local development)
-- Python 3.10 (CI and Dev Container)
+- Python 3.11 (CI and Dev Container)
 
 All tests are offline. `tests/conftest.py` forces the local LLM provider so a
 developer's `.env` key never triggers paid API calls during tests.
@@ -46,7 +46,7 @@ developer's `.env` key never triggers paid API calls during tests.
 
 [`.github/workflows/ci.yml`](https://github.com/SergeyGer/DerivLab/blob/main/.github/workflows/ci.yml)
 
-- **Python 3.10 · lint + tests** — installs pinned dependencies, runs Ruff and
+- **Python 3.11 · lint + tests** — installs pinned dependencies, runs Ruff and
   the full pytest suite.
 - **Docker image and health** — builds the image, starts the container, polls
   `/_stcore/health`, and reports the restart policy.
@@ -74,7 +74,7 @@ developer's `.env` key never triggers paid API calls during tests.
 
 `main` is protected. A pull request must pass:
 
-- `Python 3.10 · lint + tests`
+- `Python 3.11 · lint + tests`
 - `Docker image and health`
 - `Analyze Python`
 - `Docs · links + ADR`

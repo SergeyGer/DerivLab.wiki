@@ -1,5 +1,15 @@
 # Release Notes
 
+## 1.2.0 — Security update
+
+- **Streamlit 1.54.0** fixes the cache-hash collision and Windows SSRF/NTLM advisories.
+- **PyArrow 23.0.1** fixes the IPC use-after-free advisory.
+- **pytest 9.0.3** fixes the tmpdir handling advisory.
+- All seven Dependabot alerts resolved.
+- **Python 3.11** is now the minimum runtime (required by patched Streamlit/PyArrow).
+- Docker, CI, Dev Container, Makefile, and docs moved to Python 3.11.
+- Version bumped to 1.2.0; Compose and GHCR publish defaults updated.
+
 ## 1.1.0 — AI Arena
 
 - Added the **AI Arena** with AlphaVanguard AI, VoltHawk AI, and BasisDyne AI.

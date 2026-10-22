@@ -10,7 +10,7 @@ MAJOR.MINOR.PATCH
 - **MINOR** — new screen, strategy, model role, or backwards-compatible feature.
 - **PATCH** — bug fixes, docs, performance, and visual polish.
 
-Current release: **1.1.0**.
+Current release: **1.2.0**.
 
 ---
 
