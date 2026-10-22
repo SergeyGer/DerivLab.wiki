@@ -53,6 +53,8 @@ desks that trade against you and explain what they saw.
 - [CodeQL workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/codeql.yml) — Python code scanning on push, pull request, and a weekly schedule.
 - [Code scanning results](https://github.com/SergeyGer/DerivLab/security) — CodeQL alerts (currently zero).
 - [Docs workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/docs.yml) — link checking, ADR validation, versioning, and presentation assets.
+- **Coverage:** 85% with an 80% CI gate; the generated badge lives in `docs/badges/coverage.svg`.
+- **One command:** `docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest` ([GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab)).
 - `main` is branch-protected with required checks:
   - `Python 3.10 · lint + tests`
   - `Docker image and health`
