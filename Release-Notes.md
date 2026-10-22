@@ -33,4 +33,6 @@
 
 ---
 
-[Full changelog](https://github.com/SergeyGer/DerivLab/blob/main/CHANGELOG.md)
+- [GitHub release v1.1.0](https://github.com/SergeyGer/DerivLab/releases/tag/v1.1.0)
+- [Full changelog](https://github.com/SergeyGer/DerivLab/blob/main/CHANGELOG.md)
+- [Pull Request #1](https://github.com/SergeyGer/DerivLab/pull/1)
