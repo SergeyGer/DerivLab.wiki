@@ -42,18 +42,22 @@ desks that trade against you and explain what they saw.
 | Deploy it for a team | [Deployment](Deployment) |
 | Run the tests and inspect CI | [Testing & CI](Testing-and-CI) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
+| Understand the documentation system | [Documentation & ADRs](Documentation-Infrastructure) |
+| Plan a release | [Versioning](Versioning) |
 
 ---
 
 ## Repository health
 
-- [CI workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/ci.yml) — lint, 247 tests, Docker build, and container health.
+- [CI workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/ci.yml) — lint, 248 tests, Docker build, and container health.
 - [CodeQL workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/codeql.yml) — Python code scanning on push, pull request, and a weekly schedule.
 - [Code scanning results](https://github.com/SergeyGer/DerivLab/security) — CodeQL alerts (currently zero).
+- [Docs workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/docs.yml) — link checking, ADR validation, versioning, and presentation assets.
 - `main` is branch-protected with required checks:
   - `Python 3.10 · lint + tests`
   - `Docker image and health`
   - `Analyze Python`
+  - `Docs · links + ADR`
 
 ---
 

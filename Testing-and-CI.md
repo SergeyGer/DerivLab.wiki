@@ -11,13 +11,20 @@ pytest -q
 ruff check .
 ```
 
-The suite contains **247 tests** and passes on:
+The suite contains **248 tests** and passes on:
 
 - Python 3.12 (local development)
 - Python 3.10 (CI and Dev Container)
 
 All tests are offline. `tests/conftest.py` forces the local LLM provider so a
 developer's `.env` key never triggers paid API calls during tests.
+
+### Coverage
+
+- CI runs `--cov=derivlab --cov-fail-under=80`.
+- The measured total is **85%**.
+- `coverage.json` feeds `docs/badges/coverage.svg`; CI verifies the badge is not stale.
+- The full report is uploaded as a workflow artifact.
 
 ### Coverage groups
 
@@ -44,6 +51,15 @@ developer's `.env` key never triggers paid API calls during tests.
 - **Docker image and health** — builds the image, starts the container, polls
   `/_stcore/health`, and reports the restart policy.
 
+### Docs
+
+[`.github/workflows/docs.yml`](https://github.com/SergeyGer/DerivLab/blob/main/.github/workflows/docs.yml)
+
+- `Docs · links + ADR` checks local links, ADR structure, versioning, the social
+  preview, and the coverage badge.
+- Lychee checks external links with rate-limit tolerance.
+- It runs on push, pull request, and manual dispatch.
+
 ### CodeQL
 
 [`.github/workflows/codeql.yml`](https://github.com/SergeyGer/DerivLab/blob/main/.github/workflows/codeql.yml)
@@ -61,6 +77,7 @@ developer's `.env` key never triggers paid API calls during tests.
 - `Python 3.10 · lint + tests`
 - `Docker image and health`
 - `Analyze Python`
+- `Docs · links + ADR`
 
 Strict mode requires the branch to be up to date. Force pushes and branch
 deletion are disabled. Conversation resolution is required.
@@ -75,7 +92,7 @@ deletion are disabled. Conversation resolution is required.
 protected-branch flow:
 
 1. Both workflows triggered on `pull_request`.
-2. All three required checks reported success.
+2. All required checks reported success.
 3. The branch protection rule accepted the squash merge.
 4. The merged `main` commit re-ran CI and CodeQL.
 

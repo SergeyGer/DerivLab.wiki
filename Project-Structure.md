@@ -20,12 +20,17 @@ DerivLab/
 │       ├── commentary.py        # critic report, NewsWire, fallbacks
 │       ├── arena.py             # four-desk arena, scoring, triggers
 │       └── parsing.py           # tolerant JSON extraction
-├── tests/                       # 247 offline tests
-├── .github/workflows/           # CI and CodeQL
+├── tests/                       # 248 offline tests
+├── .github/workflows/           # CI, CodeQL, Docs, Publish image
 ├── .devcontainer/               # reproducible Dev Container
 ├── docs/
 │   ├── screenshots/             # README/Wiki imagery
-│   └── demo/                    # MP4, GIF, poster
+│   ├── demo/                    # MP4, GIF, poster
+│   ├── adr/                     # Architecture Decision Records
+│   ├── badges/                  # Generated coverage badge
+│   ├── social-preview.png       # 1280×640 GitHub social card
+│   ├── DOCUMENTATION.md         # Documentation system
+│   └── VERSIONING.md            # Release policy
 ├── data/
 │   ├── seed/                    # committed demo snapshot
 │   └── cache/                   # per-machine cache (gitignored)
@@ -33,6 +38,8 @@ DerivLab/
 ├── docker-compose.yml
 ├── requirements.txt
 ├── requirements-dev.txt
+├── scripts/                     # Docs + coverage badge automation
+├── lychee.toml                  # External-link policy
 ├── CHANGELOG.md
 └── README.md
 ```

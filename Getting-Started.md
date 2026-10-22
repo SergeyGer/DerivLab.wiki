@@ -6,12 +6,27 @@
 - About **4 GB of free RAM**
 - A browser
 
-Python, a database, and a market-data subscription are **not** required for the
-Docker path.
+Python, a database, and a market-data subscription are **not** required.
 
 ---
 
-## 1. Run with Docker
+## 1. One-command demo (recommended)
+
+```bash
+docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest
+```
+
+Open **http://localhost:8501**. The image includes the bundled seed and runs the
+deterministic local AI models; no API key is required.
+
+Prefer a hosted widget? Use the
+[**Try the offline demo**](https://share.streamlit.io/deploy?repository=https://github.com/SergeyGer/DerivLab&branch=main&mainModule=app.py)
+button. Streamlit Community Cloud builds from GitHub; the first deploy requires
+authorizing Streamlit with GitHub. The app itself needs no secrets.
+
+---
+
+## 2. Run with Docker Compose
 
 ```bash
 git clone https://github.com/SergeyGer/DerivLab.git
@@ -35,7 +50,7 @@ docker compose down      # remove the container (the named cache volume remains)
 
 ---
 
-## 2. Optional: connect a live AI model
+## 3. Optional: connect a live AI model
 
 The AI Arena is fully functional without a key. If you want live OpenAI critic
 and news, create a local `.env` file:
@@ -63,7 +78,7 @@ For Anthropic, Ollama, vLLM, LM Studio, and other providers, see the
 
 ---
 
-## 3. Refresh market data
+## 4. Refresh market data
 
 The app works with the bundled seed. To refresh locally:
 
@@ -80,7 +95,7 @@ download fails. See [Data Pipeline](Data-Pipeline).
 
 ---
 
-## 4. Local development (optional)
+## 5. Local development (optional)
 
 ```bash
 python3.10 -m venv .venv
@@ -101,7 +116,7 @@ ruff check .
 
 ---
 
-## 5. VS Code Dev Containers
+## 6. VS Code Dev Containers
 
 The repository includes `.devcontainer/`:
 
@@ -115,7 +130,7 @@ laptops and avoids host-specific paths. See [Deployment](Deployment).
 
 ---
 
-## 6. Verify the installation
+## 7. Verify the installation
 
 ```bash
 curl -fsS http://127.0.0.1:8501/_stcore/health

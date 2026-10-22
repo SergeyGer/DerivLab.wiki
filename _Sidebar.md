@@ -5,6 +5,8 @@
 - [Getting Started](Getting-Started)
 - [Feature Tour](Feature-Tour)
 - [FAQ](FAQ)
+- [Documentation & ADRs](Documentation-Infrastructure)
+- [Versioning](Versioning)
 
 **Core systems**
 - [Architecture](Architecture)

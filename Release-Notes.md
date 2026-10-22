@@ -13,6 +13,9 @@
 - Added CodeQL and CI status checks; `main` is protected.
 - Added a 25-second demo film, GIF, and poster.
 - Moved technical documentation into this Wiki; the README is now the story.
+- Added GHCR one-command delivery, a Streamlit one-click deploy badge, generated
+  coverage badge (85%), social preview asset, Docs link/ADR workflow, ADRs, and a
+  versioning policy.
 
 ### Verified model configuration
 
