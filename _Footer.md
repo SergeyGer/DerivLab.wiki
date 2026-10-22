@@ -1,0 +1,1 @@
+**DerivLab** · an educational options & futures strategy emulator · [README](https://github.com/SergeyGer/DerivLab) · [MIT License](https://github.com/SergeyGer/DerivLab/blob/main/LICENSE) · *Not investment advice.*

@@ -1,0 +1,91 @@
+# Deployment
+
+## Docker Compose
+
+```bash
+docker compose up -d --build
+```
+
+Services:
+
+| Service | Purpose |
+|---|---|
+| `derivlab-app` | Streamlit app on port `8501`; `restart: "no"` |
+| `derivlab-seed` | Optional profile `seed`; refreshes the cache; `restart: "no"` |
+
+The app uses the bundled seed and a named cache volume. It does **not** start
+automatically when the server reboots.
+
+---
+
+## Configuration
+
+Copy `.env.example` to `.env` for local overrides. Compose reads `.env` for
+substitution. Recreate after changes:
+
+```bash
+docker compose up -d --force-recreate
+```
+
+Do not commit `.env` or `.git-token`. See [Security](Security).
+
+---
+
+## Health and logs
+
+```bash
+curl -fsS http://127.0.0.1:8501/_stcore/health
+docker inspect derivlab-app --format '{{.State.Health.Status}}'
+docker compose logs -f derivlab-app
+```
+
+---
+
+## Data refresh
+
+```bash
+docker compose run --rm derivlab-seed
+```
+
+Or use **Data Vault → Refresh all (5Y)**.
+
+---
+
+## Ports and bind address
+
+```bash
+DERIVLAB_PORT=8502 docker compose up -d
+DERIVLAB_BIND_ADDR=0.0.0.0 docker compose up -d
+```
+
+For LAN access, place the app behind a reverse proxy with authentication. The
+default bind is loopback.
+
+---
+
+## Dev Containers
+
+Open the repository in VS Code and choose **Dev Containers: Reopen in Container**.
+The container uses Python 3.10, forwards `8501`, installs dependencies, and stops
+when the window closes.
+
+---
+
+## Production notes
+
+- Use Docker secrets or a runtime secret manager for the LLM key; environment
+  variables are visible to `docker inspect`.
+- Put the app behind TLS and authentication for shared deployments.
+- Pin the image tag (`derivlab:1.1.0`) rather than relying on a floating tag.
+- Keep `restart: "no"` unless your platform explicitly requires a supervised
+  restart policy.
+- Monitor outbound calls to the LLM provider for cost and latency.
+
+---
+
+## Reset
+
+```bash
+docker compose down -v   # removes the named cache volume
+docker compose up -d --build
+```

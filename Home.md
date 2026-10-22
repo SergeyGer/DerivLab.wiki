@@ -1,1 +1,69 @@
-Welcome to the DerivLab wiki!
+# DerivLab
+
+> **The institutional trading floor you can hold in your hand.**
+> Learn options and futures by making decisions — not by memorising formulas.
+
+DerivLab is a local-first, cinematic strategy simulator. It combines real market
+history, synthetic option chains, a live decision game, and three autonomous AI
+desks that trade against you and explain what they saw.
+
+[Watch the 25-second demo](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4) ·
+[README](https://github.com/SergeyGer/DerivLab) ·
+[Getting Started](Getting-Started)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SergeyGer/DerivLab/main/docs/demo/poster.png" alt="DerivLab AI Arena results, leaderboard and model stack" width="100%">
+</p>
+
+---
+
+## What is inside
+
+| Layer | What it does |
+|---|---|
+| **Strategy Deck** | Five field-guide playbooks: basis, covered call, cash-secured put, long straddle, iron condor. |
+| **Backtest Lab** | Payoff, equity, drawdown, cycles, Greeks, and institutional KPIs on historical data. |
+| **AI Arena** | Three autonomous rival desks, a four-desk leaderboard, a three-section critic report, and a cyberpunk NewsWire. |
+| **Hold the Position** | A live, one-day-per-second risk game with alerts, roll/hold/liquidate decisions, and a debrief. |
+| **Data Vault** | Fourteen instruments, local cache, bundled seed, provenance, and refresh controls. |
+| **Field Guide** | The language of derivatives, without the fog. |
+
+---
+
+## Start here
+
+| If you want to… | Go to… |
+|---|---|
+| Run the app in minutes | [Getting Started](Getting-Started) |
+| See every screen and what it teaches | [Feature Tour](Feature-Tour) |
+| Understand the simulation engine | [Architecture](Architecture) · [Backtest Engine](Backtest-Engine) |
+| Understand the AI desks and the async bridge | [AI Agents](AI-Agents) |
+| Pick a model for the critic and the wire | [AI Model Guide](AI-Model-Guide) |
+| Deploy it for a team | [Deployment](Deployment) |
+| Run the tests and inspect CI | [Testing & CI](Testing-and-CI) |
+| Fix a problem | [Troubleshooting](Troubleshooting) |
+
+---
+
+## Repository health
+
+- [CI workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/ci.yml) — lint, 245 tests, Docker build, and container health.
+- [CodeQL workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/codeql.yml) — Python code scanning on push, pull request, and a weekly schedule.
+- [Code scanning results](https://github.com/SergeyGer/DerivLab/security/code-scanning) — CodeQL alerts (currently zero).
+- `main` is branch-protected with required checks:
+  - `Python 3.10 · lint + tests`
+  - `Docker image and health`
+  - `Analyze Python`
+
+---
+
+## What it is not
+
+DerivLab is an **educational simulator**, not a broker or an execution system.
+Option chains are synthesized with Black-Scholes, the basis trade uses an
+idealized convergence hedge, and the AI commentary can be wrong. Nothing in
+this repository is investment advice.
+
+---
+
+**Explore the documentation using the sidebar →**

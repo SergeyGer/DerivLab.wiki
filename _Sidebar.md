@@ -1,0 +1,32 @@
+### DerivLab
+
+**Start here**
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Feature Tour](Feature-Tour)
+- [FAQ](FAQ)
+
+**Core systems**
+- [Architecture](Architecture)
+- [Backtest Engine](Backtest-Engine)
+- [Strategy Library](Strategies)
+- [AI Agents](AI-Agents)
+- [AI Model Guide](AI-Model-Guide)
+- [Data Pipeline](Data-Pipeline)
+- [Game Mode](Game-Mode)
+
+**Engineering**
+- [Configuration](Configuration)
+- [Testing & CI](Testing-and-CI)
+- [Deployment](Deployment)
+- [Security](Security)
+- [Project Structure](Project-Structure)
+- [Troubleshooting](Troubleshooting)
+- [Glossary](Glossary)
+- [Release Notes](Release-Notes)
+
+---
+
+[README](https://github.com/SergeyGer/DerivLab) ·
+[Issues](https://github.com/SergeyGer/DerivLab/issues) ·
+[Security](https://github.com/SergeyGer/DerivLab/security)
