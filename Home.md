@@ -49,7 +49,7 @@ desks that trade against you and explain what they saw.
 
 - [CI workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/ci.yml) — lint, 247 tests, Docker build, and container health.
 - [CodeQL workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/codeql.yml) — Python code scanning on push, pull request, and a weekly schedule.
-- [Code scanning results](https://github.com/SergeyGer/DerivLab/security/code-scanning) — CodeQL alerts (currently zero).
+- [Code scanning results](https://github.com/SergeyGer/DerivLab/security) — CodeQL alerts (currently zero).
 - `main` is branch-protected with required checks:
   - `Python 3.10 · lint + tests`
   - `Docker image and health`

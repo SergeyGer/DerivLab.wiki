@@ -50,7 +50,7 @@ developer's `.env` key never triggers paid API calls during tests.
 
 - Python analysis with `build-mode: none`.
 - Runs on push, pull request, a weekly schedule, and manual dispatch.
-- Uploads results to [Code Scanning](https://github.com/SergeyGer/DerivLab/security/code-scanning).
+- Uploads results to [Code Scanning](https://github.com/SergeyGer/DerivLab/security).
 
 ---
 
