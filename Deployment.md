@@ -7,7 +7,8 @@ docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest
 ```
 
 The `Publish image` workflow builds `linux/amd64` and `linux/arm64`, tags
-`latest`, the release version, and `sha-<short>`, and pushes to GHCR. The image
+`latest`, the release version, and `sha-<short>`, and pushes to GHCR.
+[View the GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab). The image
 contains the seed and local AI models; no API key is required.
 
 ### Streamlit Community Cloud

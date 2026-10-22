@@ -19,6 +19,8 @@ docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest
 Open **http://localhost:8501**. The image includes the bundled seed and runs the
 deterministic local AI models; no API key is required.
 
+[View the GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab) · tags: `latest`, `1.1.0`, `sha-<short>`.
+
 Prefer a hosted widget? Use the
 [**Try the offline demo**](https://share.streamlit.io/deploy?repository=https://github.com/SergeyGer/DerivLab&branch=main&mainModule=app.py)
 button. Streamlit Community Cloud builds from GitHub; the first deploy requires

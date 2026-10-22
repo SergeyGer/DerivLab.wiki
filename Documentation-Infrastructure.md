@@ -109,7 +109,7 @@ docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest
 
 The `Publish image` workflow builds a multi-arch image for `linux/amd64` and
 `linux/arm64`, tags it `latest`, the release version, and `sha-<short>`, and
-pushes it to GHCR.
+pushes it to GHCR. [View the package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab).
 
 The Streamlit Community Cloud deploy button requires the owner to authorize the
 first deployment, but the app itself needs no keys: local models run the arena.
