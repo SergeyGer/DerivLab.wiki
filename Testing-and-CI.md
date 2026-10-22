@@ -11,7 +11,7 @@ pytest -q
 ruff check .
 ```
 
-The suite contains **245 tests** and passes on:
+The suite contains **247 tests** and passes on:
 
 - Python 3.12 (local development)
 - Python 3.10 (CI and Dev Container)
