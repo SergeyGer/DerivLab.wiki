@@ -2,6 +2,8 @@
 
 ## 1.2.0 — Security update
 
+[GitHub release v1.2.0](https://github.com/SergeyGer/DerivLab/releases/tag/v1.2.0)
+
 - **Streamlit 1.54.0** fixes the cache-hash collision and Windows SSRF/NTLM advisories.
 - **PyArrow 23.0.1** fixes the IPC use-after-free advisory.
 - **pytest 9.0.3** fixes the tmpdir handling advisory.
@@ -46,6 +48,7 @@
 
 ---
 
+- [GitHub release v1.2.0](https://github.com/SergeyGer/DerivLab/releases/tag/v1.2.0)
 - [GitHub release v1.1.0](https://github.com/SergeyGer/DerivLab/releases/tag/v1.1.0)
 - [Full changelog](https://github.com/SergeyGer/DerivLab/blob/main/CHANGELOG.md)
 - [Pull Request #1](https://github.com/SergeyGer/DerivLab/pull/1)
