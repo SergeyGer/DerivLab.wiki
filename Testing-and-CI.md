@@ -71,11 +71,13 @@ deletion are disabled. Conversation resolution is required.
 
 ## Pull request verification
 
-A documentation and demo-media pull request is used to verify:
+[Pull Request #1](https://github.com/SergeyGer/DerivLab/pull/1) verified the
+protected-branch flow:
 
-1. Both workflows trigger on `pull_request`.
-2. All three required checks report success.
-3. The branch protection rule accepts the merge.
+1. Both workflows triggered on `pull_request`.
+2. All three required checks reported success.
+3. The branch protection rule accepted the squash merge.
+4. The merged `main` commit re-ran CI and CodeQL.
 
 ---
 

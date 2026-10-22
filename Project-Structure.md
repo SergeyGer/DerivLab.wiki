@@ -20,7 +20,7 @@ DerivLab/
 │       ├── commentary.py        # critic report, NewsWire, fallbacks
 │       ├── arena.py             # four-desk arena, scoring, triggers
 │       └── parsing.py           # tolerant JSON extraction
-├── tests/                       # 245 offline tests
+├── tests/                       # 247 offline tests
 ├── .github/workflows/           # CI and CodeQL
 ├── .devcontainer/               # reproducible Dev Container
 ├── docs/
