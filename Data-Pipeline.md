@@ -2,6 +2,26 @@
 
 DerivLab is designed to keep working when the network does not.
 
+## Data lifecycle
+
+```mermaid
+flowchart LR
+    YF[Yahoo Finance] --> CACHE[Local Parquet cache]
+    SEED[Bundled seed] --> CACHE
+    CACHE --> HV[30-day realised HV]
+    HV --> IV[Synthetic implied volatility]
+    IV --> CHAIN[Black-Scholes chain + Greeks]
+    CHAIN --> ENGINE[Backtrader engine]
+    ENGINE --> GAME[Hold the Position]
+    ENGINE --> ARENA[AI Arena]
+    YF -. failure .-> SEED
+    SEED -. missing .-> SYN[Synthetic fallback]
+```
+
+**In plain English:** the seed and cache are both valid starting points; a
+refresh is optional. The option chain is derived locally, so the simulation and
+the agent decisions never depend on a live quote feed.
+
 ---
 
 ## Sources and precedence

@@ -48,6 +48,11 @@ and a cyberpunk NewsWire.
   <img src="https://raw.githubusercontent.com/SergeyGer/DerivLab/main/docs/screenshots/ai-arena-news.png" alt="AlphaVanguard review and NewsWire" width="100%">
 </p>
 
+**Reading the Arena:** ① exact trade/critic/news model chips · ② KPI strip with
+rank, return and drawdown · ③ four-desk equity race · ④ leaderboard with model
+names and score · ⑤ AlphaVanguard verdict and NewsWire. The full event flow is
+diagrammed in [AI Agents](AI-Agents).
+
 **What you learn:** how your decisions compare with three different institutional
 mandates, and which risks the critic considers material.
 

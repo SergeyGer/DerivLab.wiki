@@ -127,3 +127,23 @@ first deployment, but the app itself needs no keys: local models run the arena.
 - no bypass actors.
 
 The classic branch-protection rule was removed after the ruleset was active.
+
+---
+
+## Versioned and tested docs
+
+- Compatibility matrix: [`docs/COMPATIBILITY.md`](https://github.com/SergeyGer/DerivLab/blob/main/docs/COMPATIBILITY.md).
+- Immutable snapshots: [`docs/versions/`](https://github.com/SergeyGer/DerivLab/tree/main/docs/versions).
+- Current version snapshot is required by the Docs check.
+- The validator checks local links, heading anchors, image alt text, Python
+  snippets, ADRs, version snapshots, and governance assets.
+- The Wiki footer records the last verified version/date.
+
+## Owners and feedback
+
+- Owner: [@SergeyGer](https://github.com/SergeyGer).
+- Review policy: [docs/OWNERS.md](https://github.com/SergeyGer/DerivLab/blob/main/docs/OWNERS.md).
+- Feedback: [documentation issue form](https://github.com/SergeyGer/DerivLab/issues/new?template=docs-feedback.yml).
+- GitHub Wiki does not expose page-level analytics; the issue form is the
+  intentional feedback signal. Use GitHub repository traffic insights for
+  aggregate, privacy-safe activity.

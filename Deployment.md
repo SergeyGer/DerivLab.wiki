@@ -1,5 +1,25 @@
 # Deployment
 
+## Deployment topology
+
+```mermaid
+flowchart TB
+    DEV[Pull request] --> RULES[Protect Main ruleset]
+    RULES --> CI[CI + CodeQL + Docs]
+    CI --> MAIN[Merge to main]
+    MAIN --> IMG[GHCR multi-arch image]
+    MAIN --> CLOUD[Streamlit Community Cloud]
+    IMG --> LOCAL[docker run]
+    LOCAL --> APP[Streamlit app]
+    CLOUD --> APP
+    APP --> SEED[Bundled seed]
+    APP --> LM[Deterministic local models]
+    APP -. optional .-> LLM[OpenAI / Anthropic]
+```
+
+**In plain English:** every route ends at the same app; the only difference is
+how it is hosted. The app always has a local path and an optional model path.
+
 ## One-command GHCR image
 
 ```bash

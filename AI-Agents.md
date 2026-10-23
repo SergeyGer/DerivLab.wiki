@@ -8,6 +8,32 @@ The layer is optional: with no API key, deterministic local models run every
 role. With a key, the narrative and optionally the decisions come from a
 configured LLM, and the UI always displays the actual model names.
 
+## One cycle, end to end
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant Arena as AI Arena
+    participant Ctx as Pre-scenario context
+    participant Desk as Three desks
+    participant BT as Backtrader + synthetic chain
+    participant Trig as Trigger extractor
+    participant AI as Critic + NewsWire
+    User->>Arena: Choose asset, scenario, mandate
+    Arena->>Ctx: Bars before scenario start
+    Ctx->>Desk: HV, percentile, trend, drawdown
+    Desk->>BT: Three mandates
+    BT->>Trig: NAV, breaches, assignments
+    Trig->>AI: Portfolio metrics + trigger timeline
+    AI-->>Arena: 3-section report + 4 headlines
+    Arena-->>User: Leaderboard, verdict, model stack
+```
+
+**In plain English:** you choose the tape; the desks see only the weather before
+the first bar; all four books trade through the same engine; the critic receives
+the resulting metrics and the actual breaches/assignments, not a generic prompt.
+
 ---
 
 ## The rival desks

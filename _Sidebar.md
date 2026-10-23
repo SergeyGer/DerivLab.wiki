@@ -3,6 +3,7 @@
 **Start here**
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Compatibility & Versions](Compatibility-and-Versions)
 - [Feature Tour](Feature-Tour)
 - [FAQ](FAQ)
 - [Documentation & ADRs](Documentation-Infrastructure)

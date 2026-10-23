@@ -31,22 +31,29 @@ desks that trade against you and explain what they saw.
 
 ---
 
-## Start here
+## Choose your path
+
+| I want to… | Time | Outcome | Start |
+|---|---:|---|---|
+| **See it working** | **2 min** | A live AI Arena, one cycle, a verdict and a news wire | [Live demo](https://derivlab-pavyratzrx7won9iv4zmcg.streamlit.app/) · [Feature Tour](Feature-Tour) |
+| **Learn the strategies** | **20 min** | Covered calls, straddles, condors, basis — and the risk behind each | [Strategy Library](Strategies) · [Feature Tour](Feature-Tour) · [Game Mode](Game-Mode) |
+| **Run or deploy it** | **30 min** | Local terminal, GHCR one-liner, or hosted widget | [Getting Started](Getting-Started) · [Deployment](Deployment) · [Compatibility](Compatibility-and-Versions) |
+
+> **New here?** Start with the 2-minute path. It needs no key, no account, and no market-data subscription.
+
+## Reference map
 
 | If you want to… | Go to… |
 |---|---|
-| Run the app in minutes | [Getting Started](Getting-Started) |
-| See every screen and what it teaches | [Feature Tour](Feature-Tour) |
 | Understand the simulation engine | [Architecture](Architecture) · [Backtest Engine](Backtest-Engine) |
 | Understand the AI desks and the async bridge | [AI Agents](AI-Agents) |
 | Pick a model for the critic and the wire | [AI Model Guide](AI-Model-Guide) |
 | Deploy it for a team | [Deployment](Deployment) |
 | Run the tests and inspect CI | [Testing & CI](Testing-and-CI) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
+| Check versions and compatibility | [Compatibility & Versions](Compatibility-and-Versions) |
 | Understand the documentation system | [Documentation & ADRs](Documentation-Infrastructure) |
 | Plan a release | [Versioning](Versioning) |
-
----
 
 ## Repository health
 

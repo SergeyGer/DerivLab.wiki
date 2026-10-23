@@ -52,3 +52,5 @@ Full policy:
 
 See [Release Notes](Release-Notes) and
 [Documentation Infrastructure](Documentation-Infrastructure).
+
+See [Compatibility & Versions](Compatibility-and-Versions) for the support matrix and version selector.
