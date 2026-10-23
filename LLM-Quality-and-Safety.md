@@ -135,8 +135,9 @@ Implementation:
 - `build_market_context` uses only bars **before** the scenario.
 - The critic/news payload contains actual NAV, return, drawdown, Sharpe, premium,
   leaderboard, and `extract_critical_triggers`.
-- Prompts say: use supplied numbers, do not invent prices/dates/trades, no
-  investment advice.
+- Prompts say: use only supplied numbers and do not invent prices, dates, or
+  trades. The NewsWire prompt explicitly forbids investment advice; the UI adds
+  the educational disclaimer to every report.
 - The critic/news never feed back into the backtest, user portfolio, or scoring.
 - Optional LLM mandates affect only simulated agents, after clamps/fallbacks.
 - There is no broker connection and no live order.
