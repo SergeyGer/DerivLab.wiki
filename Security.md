@@ -43,5 +43,5 @@ chains are not executable quotes. Nothing in the repository is investment advice
 ## Dependency alerts
 
 - Dependabot alerts are resolved before a release ships.
-- 1.2.0 upgrades Streamlit 1.54.0, PyArrow 23.0.1, and pytest 9.0.3 and requires Python 3.11.
+- 1.2.0 upgrades Streamlit 1.54.0, PyArrow 23.0.1, and pytest 9.0.3. The application supports Python 3.10–3.13; Docker and CI use Python 3.11 as the recommended baseline.
 - CI installs the same pinned manifests used by the runtime image.

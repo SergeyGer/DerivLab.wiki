@@ -8,8 +8,9 @@
 - **PyArrow 23.0.1** fixes the IPC use-after-free advisory.
 - **pytest 9.0.3** fixes the tmpdir handling advisory.
 - All seven Dependabot alerts resolved.
-- **Python 3.11** is now the minimum runtime (required by patched Streamlit/PyArrow).
-- Docker, CI, Dev Container, Makefile, and docs moved to Python 3.11.
+- Docker, CI, Dev Container, Makefile, and docs use Python 3.11 as the production baseline.
+- The application remains compatible with Python 3.10–3.13 for hosted deployments.
+- Streamlit Cloud dependency installation fixed by using NumPy 2.2.6 / SciPy 1.15.3 wheels across Python 3.10–3.13.
 - Version bumped to 1.2.0; Compose and GHCR publish defaults updated.
 
 ## 1.1.0 — AI Arena
