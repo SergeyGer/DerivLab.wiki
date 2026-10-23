@@ -21,7 +21,9 @@ deterministic local AI models; no API key is required.
 
 [View the GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab) · tags: `latest`, `1.2.0`, `sha-<short>`.
 
-Prefer a hosted widget? Use the
+**Live demo:** [Try the offline demo](https://derivlab-pavyratzrx7won9iv4zmcg.streamlit.app/).
+
+Prefer to deploy your own? Use the
 [**Try the offline demo**](https://share.streamlit.io/deploy?repository=https://github.com/SergeyGer/DerivLab&branch=main&mainModule=app.py)
 button. Streamlit Community Cloud builds from GitHub; the first deploy requires
 authorizing Streamlit with GitHub. The app itself needs no secrets.

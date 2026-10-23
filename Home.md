@@ -7,6 +7,7 @@ DerivLab is a local-first, cinematic strategy simulator. It combines real market
 history, synthetic option chains, a live decision game, and three autonomous AI
 desks that trade against you and explain what they saw.
 
+[**Try the offline demo**](https://derivlab-pavyratzrx7won9iv4zmcg.streamlit.app/) ·
 [Watch the 25-second demo](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4) ·
 [README](https://github.com/SergeyGer/DerivLab) ·
 [Getting Started](Getting-Started)
@@ -55,7 +56,7 @@ desks that trade against you and explain what they saw.
 - [Docs workflow](https://github.com/SergeyGer/DerivLab/actions/workflows/docs.yml) — link checking, ADR validation, versioning, and presentation assets.
 - **Coverage:** 85% with an 80% CI gate; the generated badge lives in `docs/badges/coverage.svg`.
 - **One command:** `docker run --rm -p 8501:8501 ghcr.io/sergeyger/derivlab:latest` ([GHCR package](https://github.com/SergeyGer/DerivLab/pkgs/container/derivlab)).
-- `main` is branch-protected with required checks:
+- `main` is protected by the **Protect Main** repository ruleset with required checks, required PRs, strict branch freshness, and no bypass actors:
   - `Python 3.11 · lint + tests`
   - `Docker image and health`
   - `Analyze Python`

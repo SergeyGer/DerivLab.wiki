@@ -113,3 +113,17 @@ pushes it to GHCR. [View the package](https://github.com/SergeyGer/DerivLab/pkgs
 
 The Streamlit Community Cloud deploy button requires the owner to authorize the
 first deployment, but the app itself needs no keys: local models run the arena.
+
+---
+
+## Branch governance
+
+`main` is protected by the modern repository ruleset **Protect Main**:
+
+- pull request required before merge;
+- required checks: Python 3.11, Docker health, CodeQL, Docs;
+- branch must be up to date before merge;
+- force pushes and deletion blocked;
+- no bypass actors.
+
+The classic branch-protection rule was removed after the ruleset was active.

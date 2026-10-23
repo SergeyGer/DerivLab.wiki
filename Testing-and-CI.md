@@ -72,7 +72,7 @@ developer's `.env` key never triggers paid API calls during tests.
 
 ## Required status checks
 
-`main` is protected. A pull request must pass:
+`main` is protected by the **Protect Main** repository ruleset. A pull request must pass:
 
 - `Python 3.11 · lint + tests`
 - `Docker image and health`
@@ -80,7 +80,8 @@ developer's `.env` key never triggers paid API calls during tests.
 - `Docs · links + ADR`
 
 Strict mode requires the branch to be up to date. Force pushes and branch
-deletion are disabled. Conversation resolution is required.
+deletion are disabled. Conversation resolution is required. The ruleset has no
+bypass actors, so the checks apply to administrators too.
 
 > The first CodeQL analysis completed with **0 alerts**.
 

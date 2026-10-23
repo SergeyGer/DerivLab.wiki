@@ -13,6 +13,8 @@ contains the seed and local AI models; no API key is required.
 
 ### Streamlit Community Cloud
 
+Live demo: <https://derivlab-pavyratzrx7won9iv4zmcg.streamlit.app/>
+
 The README's **Try the offline demo** button prefills the official deploy page
 with this repository, `main`, and `app.py`. The owner authorizes the first
 deploy; the app then runs without keys because the AI Arena falls back locally.
