@@ -134,3 +134,11 @@ When choosing a model, test:
 
 If any answer is no, the local fallback is doing its job; switch models or keep
 the deterministic path.
+
+---
+
+## Output quality
+
+Model choice is only one part of reliability. See
+[LLM Quality & Safety](LLM-Quality-and-Safety) for the hard contracts, local
+fallbacks, and human review rubric.

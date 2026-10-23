@@ -48,6 +48,7 @@ desks that trade against you and explain what they saw.
 | Understand the simulation engine | [Architecture](Architecture) · [Backtest Engine](Backtest-Engine) |
 | Understand the AI desks and the async bridge | [AI Agents](AI-Agents) |
 | Pick a model for the critic and the wire | [AI Model Guide](AI-Model-Guide) |
+| Understand how LLM quality and safety are enforced | [LLM Quality & Safety](LLM-Quality-and-Safety) |
 | Deploy it for a team | [Deployment](Deployment) |
 | Run the tests and inspect CI | [Testing & CI](Testing-and-CI) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |

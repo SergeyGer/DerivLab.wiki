@@ -159,3 +159,11 @@ the active names, provider, source, latency, and fallback reason.
 - [AI Model Guide](AI-Model-Guide) — tested models and recommendations
 - [Architecture](Architecture) — system context
 - [Testing & CI](Testing-and-CI) — agent test coverage
+
+---
+
+## Quality and reliability
+
+See [LLM Quality & Safety](LLM-Quality-and-Safety) for the acceptance pipeline,
+validators, clamps, fallback behavior, provenance, automated tests, and residual
+factual risk.

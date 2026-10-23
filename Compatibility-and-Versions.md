@@ -65,6 +65,7 @@ production baseline. Streamlit Cloud is compatible with Python 3.10–3.13.
   version snapshots, ownership, and presentation assets.
 - The Wiki footer records the last verification date.
 
+[LLM quality & safety](LLM-Quality-and-Safety) ·
 [Versioning policy](Versioning) ·
 [Documentation infrastructure](Documentation-Infrastructure) ·
 [Docs feedback](https://github.com/SergeyGer/DerivLab/issues/new?template=docs-feedback.yml)

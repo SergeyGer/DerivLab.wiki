@@ -147,3 +147,5 @@ The classic branch-protection rule was removed after the ruleset was active.
 - GitHub Wiki does not expose page-level analytics; the issue form is the
   intentional feedback signal. Use GitHub repository traffic insights for
   aggregate, privacy-safe activity.
+
+See [LLM Quality & Safety](LLM-Quality-and-Safety) for the model-output quality gates referenced from the AI documentation.

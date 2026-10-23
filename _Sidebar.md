@@ -15,6 +15,7 @@
 - [Strategy Library](Strategies)
 - [AI Agents](AI-Agents)
 - [AI Model Guide](AI-Model-Guide)
+- [LLM Quality & Safety](LLM-Quality-and-Safety)
 - [Data Pipeline](Data-Pipeline)
 - [Game Mode](Game-Mode)
 
