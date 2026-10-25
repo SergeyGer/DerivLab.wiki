@@ -55,6 +55,7 @@ desks that trade against you and explain what they saw.
 | Check versions and compatibility | [Compatibility & Versions](Compatibility-and-Versions) |
 | Understand the documentation system | [Documentation & ADRs](Documentation-Infrastructure) |
 | Plan a release | [Versioning](Versioning) |
+| See what is planned | [Roadmap #17](https://github.com/SergeyGer/DerivLab/issues/17) |
 
 ## Repository health
 

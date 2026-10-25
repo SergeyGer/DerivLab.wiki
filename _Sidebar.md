@@ -8,6 +8,7 @@
 - [FAQ](FAQ)
 - [Documentation & ADRs](Documentation-Infrastructure)
 - [Versioning](Versioning)
+- [Roadmap](https://github.com/SergeyGer/DerivLab/issues/17)
 
 **Core systems**
 - [Architecture](Architecture)
