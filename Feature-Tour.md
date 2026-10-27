@@ -108,4 +108,4 @@ more — in plain language.
 
 ## The demo film
 
-[Watch the 25-second AI Arena film](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4).
+[Watch the 80-second narrated AI Arena film](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4) · [Read the transcript](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena-transcript.md).

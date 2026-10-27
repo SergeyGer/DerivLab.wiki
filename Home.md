@@ -8,12 +8,12 @@ history, synthetic option chains, a live decision game, and three autonomous AI
 desks that trade against you and explain what they saw.
 
 [**Try the offline demo**](https://derivlab-pavyratzrx7won9iv4zmcg.streamlit.app/) ·
-[Watch the 25-second demo](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4) ·
+[Watch the 80-second demo](https://github.com/SergeyGer/DerivLab/blob/main/docs/demo/derivlab-ai-arena.mp4) ·
 [README](https://github.com/SergeyGer/DerivLab) ·
 [Getting Started](Getting-Started)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SergeyGer/DerivLab/main/docs/demo/poster.png" alt="DerivLab AI Arena results, leaderboard and model stack" width="100%">
+  <img src="https://raw.githubusercontent.com/SergeyGer/DerivLab/main/docs/demo/poster.png" alt="DerivLab AI Arena leaderboard, AlphaVanguard verdict, and model stack" width="100%">
 </p>
 
 ---
